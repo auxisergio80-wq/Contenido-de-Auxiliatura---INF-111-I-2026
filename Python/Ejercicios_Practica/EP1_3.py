@@ -1,0 +1,15 @@
+r1=int(input("r1:"))
+w1=int(input("w1:"))
+x1=int(input("x1:"))
+r2=int(input("r2:"))
+w2=int(input("w2:"))
+x2=int(input("x2:"))
+r3=int(input("r3:"))
+w3=int(input("w3:"))
+x3=int(input("x3:"))
+
+s1=(r1*4)+(w1*2)+(x1*1)
+s2=(r2*4)+(w2*2)+(x2*1)
+s3=(r3*4)+(w3*2)+(x3*1)
+
+print(s1,s2,s3)
